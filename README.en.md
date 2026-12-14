@@ -45,9 +45,10 @@ Disable the plugin row to remove the button entirely — nothing else changes.
 
 ## Compatibility
 
-- Running version: DSH `0.2.2-rc.5` (`package.json` → `engines.dsh: ^0.2.2-rc.5`).
+- Supports DSH `0.2.2-rc.5` through 0.2.x and 0.3.x (`package.json` → `engines.dsh: >=0.2.2-rc.5 <0.4.0-0`); verified on `0.3.0-rc.2` (React 19 client runtime).
 - Requires the client model-selection plugin (`ctx.modelDirectories`); addressed subagent sessions cannot change models, so the seat stays inert there.
 - No build step: `lib/client.js` is the artifact, loaded through DSH's Client module system.
+- Upgrading from 0.1.0: 0.1.0 pinned `engines.dsh` to `^0.2.2-rc.5`, which DSH 0.3.x rejects as `incompatible-version`; 0.1.1 only widens that range and changes no plugin code.
 
 ## How it works
 

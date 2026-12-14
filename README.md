@@ -52,9 +52,10 @@ DSH 把「思考强度」（`reasoningEffort`）藏在模型菜单的第二层�
 
 ## 兼容性
 
-- 运行版本：DSH `0.2.2-rc.5`（`package.json` 的 `engines.dsh: ^0.2.2-rc.5`）。
+- 支持 DSH `0.2.2-rc.5` 起的 0.2.x 与 0.3.x（`package.json` 的 `engines.dsh: >=0.2.2-rc.5 <0.4.0-0`）；当前在 `0.3.0-rc.2` 上验证通过（客户端运行时为 React 19）。
 - 需要客户端的模型选择插件在位（`ctx.modelDirectories`）。子代理会话不支持改模型，此时按钮保持惰性。
 - 无构建步骤：`lib/client.js` 就是产物，浏览器端通过 DSH 的 Client 模块系统加载。
+- 如果从 0.1.0 升级：`0.1.0` 把 `engines.dsh` 写死成 `^0.2.2-rc.5`，在 0.3.x 上会被判为 `incompatible-version`；`0.1.1` 只放宽了这个范围，插件代码未改。
 
 ## 工作原理（实现要点）
 

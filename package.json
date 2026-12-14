@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-thinking-brain",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Brain button in the composer that opens an animated thinking-effort slider, segmented by the selected model's own reasoning levels and kept in sync with the built-in model menu control.",
   "type": "module",
   "main": "lib/index.js",
@@ -24,7 +24,7 @@
   ],
   "engines": {
     "node": ">=20",
-    "dsh": "^0.2.2-rc.5"
+    "dsh": ">=0.2.2-rc.5 <0.4.0-0"
   },
   "keywords": [
     "dsh",
