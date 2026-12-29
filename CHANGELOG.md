@@ -2,6 +2,21 @@
 
 本文件记录 `dsh-plugin-thinking-brain` 的版本变化。格式参考 Keep a Changelog，版本号遵循 SemVer。
 
+## [0.1.2] - 2026-12-29
+
+兼容 DSH `0.4.0-rc.1`（0.4.x 系列）。
+
+### Changed
+
+- `engines.dsh` 由 `>=0.2.2-rc.5 <0.4.0-0` 改为 `>=0.2.2-rc.5`：去掉上限，之后 0.4.x / 0.5.x 的小版本升级不会再因为版本闸门把插件整个禁用。
+- 0.4.0 升级核对：本插件依赖的客户端接口（`ctx.modelDirectories.directoryFor()` 与 `ModelDirectory` store / `select()`、`conversation.input.right` 槽位、`hooks`/`inject`/`locale` 注入、`__ModuleLoader__.load` 注册格式、主题 token 与 `data-ds-dark-theme` 属性、React 19.3.1）均保持兼容，插件功能代码未改。
+- README 兼容性说明同步更新为 0.2.2-rc.5 起（已在 0.2.2-rc.5、0.3.0-rc.2、0.4.0-rc.1 验证）。
+
+### Verified
+
+- 在 DSH `0.4.0-rc.1` 的 Web 客户端里重新启用插件后，`conversation.input.right` 槽位占用者 `thinking-brain` 为 active。
+- React 19.3.1 + jsdom 回归：56 项检查全部通过。
+
 ## [0.1.1] - 2026-12-15
 
 兼容 DSH `0.3.0-rc.2`（0.3.x 系列）。
